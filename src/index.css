@@ -1,0 +1,480 @@
+/* =========================================================
+   PREMIUM GLOBAL WEBSITE SYSTEM
+========================================================= */
+
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --primary-light: #38bdf8;
+
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+
+  --page-bg: #f8fafc;
+  --section-bg: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.92);
+
+  --border: rgba(15, 23, 42, 0.09);
+  --border-blue: rgba(14, 165, 233, 0.18);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+
+  --shadow-sm:
+    0 4px 15px rgba(15, 23, 42, 0.06);
+
+  --shadow-md:
+    0 15px 40px rgba(15, 23, 42, 0.09);
+
+  --shadow-lg:
+    0 25px 70px rgba(15, 23, 42, 0.12);
+}
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--page-bg);
+  color: var(--text-main);
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  line-height: 1.6;
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   GLOBAL ELEMENTS
+========================================================= */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+
+  overflow: hidden;
+
+  border-bottom: 1px solid var(--border);
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* =========================================================
+   SECTION COMMON SPACING
+========================================================= */
+
+section:not(.hero-section) {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-title {
+  position: relative;
+
+  margin-bottom: 12px;
+
+  color: var(--text-main);
+
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+
+  letter-spacing: -1px;
+}
+
+.section-title::after {
+  content: "";
+
+  display: block;
+
+  width: 55px;
+  height: 4px;
+
+  margin: 12px auto 0;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    var(--primary-dark),
+    var(--primary-light)
+  );
+}
+
+.section-subtitle {
+  max-width: 700px;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  color: var(--text-muted);
+
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   PREMIUM CARD SYSTEM
+========================================================= */
+
+.work-experience-card,
+.certificate-card,
+.feedback-card,
+.project-card,
+.skill-card,
+.about-card,
+.contact-card,
+.education-card {
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-lg);
+
+  background: var(--card-bg);
+
+  box-shadow: var(--shadow-sm);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.work-experience-card:hover,
+.certificate-card:hover,
+.feedback-card:hover,
+.project-card:hover,
+.skill-card:hover,
+.about-card:hover,
+.contact-card:hover,
+.education-card:hover {
+  border-color: var(--border-blue);
+
+  transform: translateY(-5px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+/* =========================================================
+   CARD INNER BORDER / GLOW
+========================================================= */
+
+.work-experience-card::before,
+.certificate-card::before,
+.feedback-card::before,
+.project-card::before,
+.skill-card::before,
+.about-card::before,
+.contact-card::before,
+.education-card::before {
+  pointer-events: none;
+}
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.section-badge,
+.feedback-badge {
+  border: 1px solid var(--border-blue);
+
+  border-radius: 30px;
+
+  background: rgba(14, 165, 233, 0.08);
+
+  color: var(--primary-dark);
+
+  box-shadow:
+    0 6px 20px rgba(14, 165, 233, 0.06);
+}
+
+/* =========================================================
+   FORM GLOBAL
+========================================================= */
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* =========================================================
+   DARK THEME
+========================================================= */
+
+[data-theme="dark"],
+.dark-theme {
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --page-bg: #020617;
+  --section-bg: #020617;
+
+  --card-bg: rgba(15, 23, 42, 0.88);
+
+  --border: rgba(148, 163, 184, 0.13);
+  --border-blue: rgba(56, 189, 248, 0.22);
+
+  --shadow-sm:
+    0 5px 20px rgba(0, 0, 0, 0.22);
+
+  --shadow-md:
+    0 15px 45px rgba(0, 0, 0, 0.32);
+
+  --shadow-lg:
+    0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] body,
+.dark-theme body {
+  background: #020617;
+  color: #f8fafc;
+}
+
+[data-theme="dark"] section,
+.dark-theme section {
+  border-bottom-color: rgba(56, 189, 248, 0.08);
+}
+
+[data-theme="dark"] .section-title,
+.dark-theme .section-title {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .section-subtitle,
+.dark-theme .section-subtitle {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .section-badge,
+[data-theme="dark"] .feedback-badge,
+.dark-theme .section-badge,
+.dark-theme .feedback-badge {
+  background: rgba(14, 165, 233, 0.1);
+  border-color: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #0ea5e9,
+    #0284c7
+  );
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0284c7;
+}
+
+[data-theme="dark"]::-webkit-scrollbar-track,
+.dark-theme::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 991px) {
+
+  .container {
+    max-width: 100%;
+
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  section:not(.hero-section) {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .section-title {
+    font-size: clamp(30px, 6vw, 42px);
+  }
+
+  .section-subtitle {
+    font-size: 15px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  section:not(.hero-section) {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .section-title {
+    font-size: 31px;
+    letter-spacing: -0.5px;
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .work-experience-card,
+  .certificate-card,
+  .feedback-card,
+  .project-card,
+  .skill-card,
+  .about-card,
+  .contact-card,
+  .education-card {
+    border-radius: 20px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .container {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  section:not(.hero-section) {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}

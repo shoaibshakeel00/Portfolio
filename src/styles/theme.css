@@ -1,0 +1,86 @@
+/* ===========================
+        PREMIUM THEME
+=========================== */
+
+*{
+  transition:
+    background-color .35s ease,
+    color .35s ease,
+    border-color .35s ease;
+}
+
+.theme-toggle-btn{
+  width:46px;
+  height:46px;
+  border:none;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  font-size:20px;
+
+  background:linear-gradient(135deg,#0ea5e9,#2563eb);
+  color:#fff;
+
+  box-shadow:0 0 20px rgba(14,165,233,.35);
+
+  transition:.35s;
+}
+
+.theme-toggle-btn:hover{
+  transform:rotate(180deg) scale(1.08);
+  box-shadow:0 0 35px rgba(14,165,233,.65);
+}
+
+/* DARK */
+
+body[data-theme="dark"]{
+  background:#050816;
+  color:#fff;
+}
+
+/* LIGHT */
+
+body[data-theme="light"]{
+  background:#f8fafc;
+  color:#0f172a;
+}
+
+body[data-theme="light"] .custom-navbar{
+  background:rgba(255,255,255,.9);
+}
+
+body[data-theme="light"] .navbar-brand{
+  color:#111827 !important;
+}
+
+body[data-theme="light"] .nav-link{
+  color:#334155 !important;
+}
+
+body[data-theme="light"] .dropdown-menu{
+  background:#ffffff;
+}
+
+body[data-theme="light"] .dropdown-item{
+  color:#111827;
+}
+
+body[data-theme="light"] .hero{
+  background:#f8fafc;
+}
+
+body[data-theme="light"] .hero-title{
+  color:#111827;
+}
+
+body[data-theme="light"] .hero-desc{
+  color:#475569;
+}
+
+body[data-theme="light"] .social-icons a{
+  background:#ffffff;
+  color:#111827;
+  border:1px solid #e2e8f0;
+}

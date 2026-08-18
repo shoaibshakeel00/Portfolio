@@ -1,0 +1,61 @@
+/* =====================================================
+   PREMIUM TOP BAR — CONTACT INFORMATION
+===================================================== */
+.topbar{
+  position:fixed;
+  top:0;left:0;width:100%;
+  min-height:42px;
+  background:#020617;
+  color:#cbd5e1;
+  border-bottom:1px solid rgba(56,189,248,.15);
+  z-index:10000;
+  display:flex;
+  align-items:center;
+}
+.topbar-container{
+  width:100%;max-width:1320px;margin:0 auto;
+  min-height:42px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.topbar-left{display:flex;align-items:center;gap:22px;min-width:0}
+.topbar-link,.topbar-whatsapp{
+  display:inline-flex;align-items:center;gap:7px;
+  text-decoration:none;font-size:13px;font-weight:600;
+  white-space:nowrap;transition:.3s ease;
+}
+.topbar-link{color:#cbd5e1}.topbar-whatsapp{color:#86efac}
+.topbar-link svg{color:#38bdf8}.topbar-whatsapp svg{color:#22c55e}
+.topbar-link:hover{color:#38bdf8}.topbar-whatsapp:hover{color:#4ade80}
+.topbar-social{display:flex;align-items:center;gap:8px}
+.topbar-social a{
+  width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+  border-radius:50%;color:#94a3b8;background:rgba(255,255,255,.05);
+  text-decoration:none;transition:.3s ease;
+}
+.topbar-social a:hover{color:#fff;background:#0ea5e9;transform:translateY(-2px)}
+.custom-navbar{top:42px!important}
+[data-theme="dark"] .topbar,.dark-theme .topbar{background:#020617}
+
+/* Tablet */
+@media(max-width:991px){
+  .topbar-left{gap:14px}
+  .topbar-link,.topbar-whatsapp{font-size:11px}
+  .topbar-social{display:none}
+}
+
+/* Mobile: email + phone + WhatsApp all remain visible */
+@media(max-width:600px){
+  .topbar{min-height:48px}
+  .topbar-container{min-height:48px;padding:0 8px;justify-content:center}
+  .topbar-left{width:100%;display:grid;grid-template-columns:1.45fr .9fr .85fr;gap:5px;align-items:center}
+  .topbar-link,.topbar-whatsapp{min-width:0;justify-content:center;gap:4px;font-size:8.5px;font-weight:600;overflow:hidden}
+  .topbar-link span,.topbar-whatsapp span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .topbar-link svg,.topbar-whatsapp svg{font-size:10px;flex:0 0 auto}
+  .custom-navbar{top:48px!important}
+}
+
+@media(max-width:380px){
+  .topbar-container{padding:0 5px}
+  .topbar-left{grid-template-columns:1.4fr .88fr .82fr;gap:2px}
+  .topbar-link,.topbar-whatsapp{font-size:7.5px}
+}
